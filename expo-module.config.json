@@ -1,0 +1,25 @@
+{
+  "platforms": [
+    "apple",
+    "android"
+  ],
+  "apple": {
+    "modules": [
+      "ExpoTappayModule"
+    ],
+    "appDelegateSubscribers": [
+      "ExpoTappayLinePayLifecycleDelegate"
+    ]
+  },
+  "android": {
+    "modules": [
+      "dev.stanma.tappay.ExpoTappayModule"
+    ],
+    "gradleAarProjects": [
+      {
+        "name": "tappay-android-aar",
+        "aarFilePath": "android/libs/tpdirect-3.10.0.aar"
+      }
+    ]
+  }
+}
